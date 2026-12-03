@@ -39,7 +39,4 @@ Dextab|Wanjex
 ![img](https://raw.githubusercontent.com/adiwj/adiwj.github.io/master/Preview/dextab.png)|![img](https://raw.githubusercontent.com/adiwj/adiwj.github.io/master/Preview/wanjex.png)
 
 ----------------------------------------
-- Facebook : www.facebook.com/diiwjyx
-- Instagram : www.instagram.com/tuahafriadi_
-
 Thank you
